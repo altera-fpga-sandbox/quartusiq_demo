@@ -1,0 +1,5 @@
+Refer to the attached diagram and create a new VDS system that is the Altera equivalent of this design.
+You choose among technically reasonable alternatives. Make the best-supported engineering choice. If a tool operation fails, inspect the error, recover with the next valid catalog IP and continue.
+Validate the system, fix any issues, save it, generate the system.
+
+

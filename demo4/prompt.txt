@@ -1,0 +1,5 @@
+Refer to the attached diagram and create a complete new VDS system that is the Altera functional equivalent for the currently open Quartus project and device. 
+
+Do not ask me for design choices. Inspect the project, device support, Altera IP catalog, and documentation; choose the best-supported compatible IP and settings. Preserve every diagram function. For board-dependent details not present in the project, instantiate the appropriate supported IP and export its physical interfaces without inventing pin assignments. Do not create unconstrained top-level ports. I do not have board constraints, a schematic, or a pin table. Use your Altera FPGA expertise to select the most defensible compatible defaults and required project assignments; If the exact interface is unsupported, choose the closest supported replacement and state it only after completing the system. 
+
+Recover from tool or IP failures using valid alternatives. Validate, automatically fix all issues, save, and generate the system.

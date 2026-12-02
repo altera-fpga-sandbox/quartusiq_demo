@@ -1,0 +1,25 @@
+Create a new VDS system for this open Quartus project targeting an Agilex 5 device.
+
+System name: agx5_sensor_ctrl
+
+Build a real-world soft-CPU sensor/control subsystem:
+
+1. Nios V/m (or best available Nios V for Agilex 5)
+2. 128 KiB on-chip RAM for code/data
+3. JTAG UART for debug console
+4. UART for external sensor/host link
+5. Two PIO blocks: 32-bit output (sensor enables / LEDs) and 32-bit input (status / switches)
+6. Interval timer + system ID
+7. Clock source / clock bridge and reset / reset-release IP as required for Agilex 5
+8. Wire all clocks, resets, Avalon-MM masters/slaves, and IRQs correctly
+9. Assign a clean non-overlapping address map
+10. Export only: clk, reset, uart_tx/rx (or conduit), pio out, pio in
+
+Requirements:
+- Use VDS MCP tools only (create_system with force if needed, create_cell, connect, set_properties, assign_base_address, validate_system, generate_system)
+- Prefer Agilex 5–supported catalog IP; if create_cell fails as unsupported, retry with the next valid catalog name
+- Do not invent VLNV vendor/library strings
+- After validate_system, fix remaining failures, then generate_system once for synthesis
+- Report: instances used, connection summary, address map, exported ports, and any unresolved interfaces
+
+Do not open or copy an existing project system as a template; create a fresh system.

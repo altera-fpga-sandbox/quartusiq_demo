@@ -1,1 +1,1 @@
-# quartusiq_demo
+# QuartusIQ Demo

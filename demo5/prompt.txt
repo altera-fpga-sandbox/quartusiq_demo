@@ -1,1 +1,2 @@
-Create a VDS system based on VideoPipeline.png, using Video and Vision Procession IP. Set max frame size to 4096 x 4096. Connect a Nios V/m with on-chip memory and jtag uart to the CSR interfaces.
+Create a VDS system based on VideoPipeline.png, using Video and Vision Procession IP. Set max frame size to 4096 x 4096. Connect a Nios V/m with on-chip memory and jtag uart to the CSR interfaces. 
+Do not ask me for design choices. Inspect the project, device support, Altera IP catalog, and documentation; choose the best-supported compatible IP and settings. 
